@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-03T22:47+00:00",
+ "actualizado": "2026-12-03T23:33+00:00",
  "config": {
   "bankroll": 1000,
   "kelly": 0.25,
@@ -4062,7 +4062,7 @@
   "brier_cierre": 0.2422,
   "acierto_modelo": 60.6,
   "acierto_mercado": 58.7,
-  "prob_modelo_mejor": 0.255,
+  "prob_modelo_mejor": 0.261,
   "serie": [
    {
     "dia": "2026-11-14",
