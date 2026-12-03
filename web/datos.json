@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-02T23:50+00:00",
+ "actualizado": "2026-12-03T22:47+00:00",
  "config": {
   "bankroll": 1000,
   "kelly": 0.25,
@@ -14,1612 +14,6 @@
  },
  "proximos": [
   {
-   "id": "553f927b33101f213f02080af0b0aa8f",
-   "inicio": "2026-12-03T00:10:00+00:00",
-   "local": "PHI",
-   "visita": "DEN",
-   "lados": [
-    {
-     "equipo": "DEN",
-     "local": false,
-     "modelo": 47.5,
-     "mercado": 71.4,
-     "momio": -297,
-     "casa": "típica (30 casas)",
-     "pinnacle": -271,
-     "ev": -20.5,
-     "prob": 59.5,
-     "estado": "sospechosa",
-     "monto": 0,
-     "bajas": []
-    },
-    {
-     "equipo": "PHI",
-     "local": true,
-     "modelo": 52.5,
-     "mercado": 28.6,
-     "momio": 235,
-     "casa": "típica (30 casas)",
-     "pinnacle": 242,
-     "ev": 35.8,
-     "prob": 40.5,
-     "estado": "sospechosa",
-     "monto": 0,
-     "bajas": []
-    }
-   ],
-   "puntos": [
-    {
-     "mercado": "spreads",
-     "lado": "V",
-     "texto": "DEN -8",
-     "modelo": 24.9,
-     "mercado_pct": 50.9,
-     "momio": -114,
-     "casa": "típica (8 casas)",
-     "ev": -30.4,
-     "estado": "sospechosa",
-     "monto": 0
-    },
-    {
-     "mercado": "spreads",
-     "lado": "L",
-     "texto": "PHI +8",
-     "modelo": 75.1,
-     "mercado_pct": 49.1,
-     "momio": -105,
-     "casa": "típica (8 casas)",
-     "ev": 23.0,
-     "estado": "sospechosa",
-     "monto": 0
-    },
-    {
-     "mercado": "totals",
-     "lado": "Over",
-     "texto": "Over 228.5",
-     "modelo": 46.7,
-     "mercado_pct": 49.8,
-     "momio": -110,
-     "casa": "típica (18 casas)",
-     "ev": -7.7,
-     "estado": "nada",
-     "monto": 0
-    },
-    {
-     "mercado": "totals",
-     "lado": "Under",
-     "texto": "Under 228.5",
-     "modelo": 53.3,
-     "mercado_pct": 50.2,
-     "momio": -110,
-     "casa": "típica (18 casas)",
-     "ev": -1.4,
-     "estado": "nada",
-     "monto": 0
-    }
-   ],
-   "justo": [
-    {
-     "mercado": "h2h",
-     "lado": "DEN",
-     "linea": null,
-     "prob": 0.7141,
-     "minimo": -233,
-     "justo": -249
-    },
-    {
-     "mercado": "h2h",
-     "lado": "PHI",
-     "linea": null,
-     "prob": 0.2859,
-     "minimo": 257,
-     "justo": 250
-    },
-    {
-     "mercado": "spreads",
-     "lado": "DEN",
-     "linea": -8.0,
-     "prob": 0.5093,
-     "minimo": 101,
-     "justo": -103
-    },
-    {
-     "mercado": "spreads",
-     "lado": "PHI",
-     "linea": 8.0,
-     "prob": 0.4907,
-     "minimo": 108,
-     "justo": 104
-    },
-    {
-     "mercado": "totals",
-     "lado": "Over",
-     "linea": 228.5,
-     "prob": 0.4977,
-     "minimo": 105,
-     "justo": 101
-    },
-    {
-     "mercado": "totals",
-     "lado": "Under",
-     "linea": 228.5,
-     "prob": 0.5023,
-     "minimo": 104,
-     "justo": -100
-    }
-   ],
-   "proyeccion": {
-    "margen_local": 1.3,
-    "total": 226.9,
-    "margen_apuesta": -3.3,
-    "total_apuesta": 227.7,
-    "pin_spread_local": 8.0,
-    "pin_total": 228.5,
-    "sigma_margen": 14.1,
-    "sigma_total": 19.1
-   }
-  },
-  {
-   "id": "3b94066b7b4f0aebb4edf86db90eedfe",
-   "inicio": "2026-12-03T00:10:00+00:00",
-   "local": "DET",
-   "visita": "MEM",
-   "lados": [
-    {
-     "equipo": "MEM",
-     "local": false,
-     "modelo": 34.2,
-     "mercado": 40.9,
-     "momio": 135,
-     "casa": "típica (30 casas)",
-     "pinnacle": 140,
-     "ev": -11.9,
-     "prob": 37.5,
-     "estado": "nada",
-     "monto": 0,
-     "bajas": []
-    },
-    {
-     "equipo": "DET",
-     "local": true,
-     "modelo": 65.8,
-     "mercado": 59.1,
-     "momio": -162,
-     "casa": "típica (30 casas)",
-     "pinnacle": -152,
-     "ev": 1.1,
-     "prob": 62.5,
-     "estado": "nada",
-     "monto": 0,
-     "bajas": []
-    }
-   ],
-   "puntos": [
-    {
-     "mercado": "spreads",
-     "lado": "V",
-     "texto": "MEM +3.5",
-     "modelo": 44.3,
-     "mercado_pct": 49.5,
-     "momio": -110,
-     "casa": "típica (24 casas)",
-     "ev": -10.0,
-     "estado": "nada",
-     "monto": 0
-    },
-    {
-     "mercado": "spreads",
-     "lado": "L",
-     "texto": "DET -3.5",
-     "modelo": 55.7,
-     "mercado_pct": 50.5,
-     "momio": -110,
-     "casa": "típica (24 casas)",
-     "ev": 0.9,
-     "estado": "nada",
-     "monto": 0
-    },
-    {
-     "mercado": "totals",
-     "lado": "Over",
-     "texto": "Over 215.5",
-     "modelo": 68.0,
-     "mercado_pct": 50.9,
-     "momio": -110,
-     "casa": "típica (16 casas)",
-     "ev": 10.8,
-     "estado": "sospechosa",
-     "monto": 0
-    },
-    {
-     "mercado": "totals",
-     "lado": "Under",
-     "texto": "Under 215.5",
-     "modelo": 32.0,
-     "mercado_pct": 49.1,
-     "momio": -110,
-     "casa": "típica (16 casas)",
-     "ev": -20.1,
-     "estado": "sospechosa",
-     "monto": 0
-    }
-   ],
-   "justo": [
-    {
-     "mercado": "h2h",
-     "lado": "DET",
-     "linea": null,
-     "prob": 0.5914,
-     "minimo": -138,
-     "justo": -144
-    },
-    {
-     "mercado": "h2h",
-     "lado": "MEM",
-     "linea": null,
-     "prob": 0.4086,
-     "minimo": 150,
-     "justo": 145
-    },
-    {
-     "mercado": "spreads",
-     "lado": "DET",
-     "linea": -3.5,
-     "prob": 0.5046,
-     "minimo": 103,
-     "justo": -101
-    },
-    {
-     "mercado": "spreads",
-     "lado": "MEM",
-     "linea": 3.5,
-     "prob": 0.4954,
-     "minimo": 106,
-     "justo": 102
-    },
-    {
-     "mercado": "totals",
-     "lado": "Over",
-     "linea": 215.0,
-     "prob": 0.5092,
-     "minimo": 101,
-     "justo": -103
-    },
-    {
-     "mercado": "totals",
-     "lado": "Under",
-     "linea": 215.0,
-     "prob": 0.4908,
-     "minimo": 108,
-     "justo": 104
-    }
-   ],
-   "proyeccion": {
-    "margen_local": 5.5,
-    "total": 223.7,
-    "margen_apuesta": 4.5,
-    "total_apuesta": 219.4,
-    "pin_spread_local": -3.5,
-    "pin_total": 215.0,
-    "sigma_margen": 14.1,
-    "sigma_total": 19.1
-   }
-  },
-  {
-   "id": "5facc89070f97fbf6de9a946d1560265",
-   "inicio": "2026-12-03T00:40:00+00:00",
-   "local": "BOS",
-   "visita": "CHA",
-   "lados": [
-    {
-     "equipo": "CHA",
-     "local": false,
-     "modelo": 19.4,
-     "mercado": 17.6,
-     "momio": 436,
-     "casa": "típica (30 casas)",
-     "pinnacle": 454,
-     "ev": -0.7,
-     "prob": 18.5,
-     "estado": "nada",
-     "monto": 0,
-     "bajas": []
-    },
-    {
-     "equipo": "BOS",
-     "local": true,
-     "modelo": 80.6,
-     "mercado": 82.4,
-     "momio": -625,
-     "casa": "típica (30 casas)",
-     "pinnacle": -544,
-     "ev": -5.5,
-     "prob": 81.5,
-     "estado": "nada",
-     "monto": 0,
-     "bajas": []
-    }
-   ],
-   "puntos": [
-    {
-     "mercado": "spreads",
-     "lado": "V",
-     "texto": "CHA +12.5",
-     "modelo": 56.4,
-     "mercado_pct": 50.2,
-     "momio": -110,
-     "casa": "típica (23 casas)",
-     "ev": 1.6,
-     "estado": "nada",
-     "monto": 0
-    },
-    {
-     "mercado": "spreads",
-     "lado": "L",
-     "texto": "BOS -12.5",
-     "modelo": 43.6,
-     "mercado_pct": 49.8,
-     "momio": -110,
-     "casa": "típica (23 casas)",
-     "ev": -10.7,
-     "estado": "nada",
-     "monto": 0
-    },
-    {
-     "mercado": "totals",
-     "lado": "Over",
-     "texto": "Over 204.5",
-     "modelo": 74.1,
-     "mercado_pct": 49.8,
-     "momio": -114,
-     "casa": "típica (11 casas)",
-     "ev": 19.1,
-     "estado": "sospechosa",
-     "monto": 0
-    },
-    {
-     "mercado": "totals",
-     "lado": "Under",
-     "texto": "Under 204.5",
-     "modelo": 25.9,
-     "mercado_pct": 50.2,
-     "momio": -110,
-     "casa": "típica (11 casas)",
-     "ev": -30.2,
-     "estado": "sospechosa",
-     "monto": 0
-    }
-   ],
-   "justo": [
-    {
-     "mercado": "h2h",
-     "lado": "BOS",
-     "linea": null,
-     "prob": 0.8239,
-     "minimo": -420,
-     "justo": -467
-    },
-    {
-     "mercado": "h2h",
-     "lado": "CHA",
-     "linea": null,
-     "prob": 0.1761,
-     "minimo": 480,
-     "justo": 468
-    },
-    {
-     "mercado": "spreads",
-     "lado": "BOS",
-     "linea": -12.5,
-     "prob": 0.4977,
-     "minimo": 105,
-     "justo": 101
-    },
-    {
-     "mercado": "spreads",
-     "lado": "CHA",
-     "linea": 12.5,
-     "prob": 0.5023,
-     "minimo": 104,
-     "justo": -100
-    },
-    {
-     "mercado": "totals",
-     "lado": "Over",
-     "linea": 205.0,
-     "prob": 0.4977,
-     "minimo": 105,
-     "justo": 101
-    },
-    {
-     "mercado": "totals",
-     "lado": "Under",
-     "linea": 205.0,
-     "prob": 0.5023,
-     "minimo": 104,
-     "justo": -100
-    }
-   ],
-   "proyeccion": {
-    "margen_local": 10.2,
-    "total": 217.1,
-    "margen_apuesta": 11.4,
-    "total_apuesta": 211.1,
-    "pin_spread_local": -12.5,
-    "pin_total": 205.0,
-    "sigma_margen": 14.1,
-    "sigma_total": 19.1
-   }
-  },
-  {
-   "id": "d89cd439ff435e1db83d44923cf86a8b",
-   "inicio": "2026-12-03T01:10:00+00:00",
-   "local": "ATL",
-   "visita": "IND",
-   "lados": [
-    {
-     "equipo": "IND",
-     "local": false,
-     "modelo": 26.5,
-     "mercado": 32.6,
-     "momio": 192,
-     "casa": "típica (30 casas)",
-     "pinnacle": 200,
-     "ev": -13.7,
-     "prob": 29.5,
-     "estado": "nada",
-     "monto": 0,
-     "bajas": []
-    },
-    {
-     "equipo": "ATL",
-     "local": true,
-     "modelo": 73.5,
-     "mercado": 67.4,
-     "momio": -239,
-     "casa": "típica (30 casas)",
-     "pinnacle": -221,
-     "ev": -0.1,
-     "prob": 70.5,
-     "estado": "nada",
-     "monto": 0,
-     "bajas": []
-    }
-   ],
-   "puntos": [
-    {
-     "mercado": "spreads",
-     "lado": "V",
-     "texto": "IND +6",
-     "modelo": 42.7,
-     "mercado_pct": 50.5,
-     "momio": -108,
-     "casa": "típica (10 casas)",
-     "ev": -10.5,
-     "estado": "nada",
-     "monto": 0
-    },
-    {
-     "mercado": "spreads",
-     "lado": "L",
-     "texto": "ATL -6",
-     "modelo": 57.3,
-     "mercado_pct": 49.5,
-     "momio": -110,
-     "casa": "típica (10 casas)",
-     "ev": 2.4,
-     "estado": "nada",
-     "monto": 0
-    },
-    {
-     "mercado": "totals",
-     "lado": "Over",
-     "texto": "Over 227.5",
-     "modelo": 48.2,
-     "mercado_pct": 51.3,
-     "momio": -110,
-     "casa": "típica (17 casas)",
-     "ev": -8.2,
-     "estado": "nada",
-     "monto": 0
-    },
-    {
-     "mercado": "totals",
-     "lado": "Under",
-     "texto": "Under 227.5",
-     "modelo": 51.8,
-     "mercado_pct": 48.7,
-     "momio": -110,
-     "casa": "típica (17 casas)",
-     "ev": -0.9,
-     "estado": "nada",
-     "monto": 0
-    }
-   ],
-   "justo": [
-    {
-     "mercado": "h2h",
-     "lado": "ATL",
-     "linea": null,
-     "prob": 0.6738,
-     "minimo": -194,
-     "justo": -206
-    },
-    {
-     "mercado": "h2h",
-     "lado": "IND",
-     "linea": null,
-     "prob": 0.3262,
-     "minimo": 213,
-     "justo": 207
-    },
-    {
-     "mercado": "spreads",
-     "lado": "ATL",
-     "linea": -6.0,
-     "prob": 0.4954,
-     "minimo": 106,
-     "justo": 102
-    },
-    {
-     "mercado": "spreads",
-     "lado": "IND",
-     "linea": 6.0,
-     "prob": 0.5046,
-     "minimo": 103,
-     "justo": -101
-    },
-    {
-     "mercado": "totals",
-     "lado": "Over",
-     "linea": 227.0,
-     "prob": 0.5125,
-     "minimo": -100,
-     "justo": -105
-    },
-    {
-     "mercado": "totals",
-     "lado": "Under",
-     "linea": 227.0,
-     "prob": 0.4875,
-     "minimo": 110,
-     "justo": 106
-    }
-   ],
-   "proyeccion": {
-    "margen_local": 8.5,
-    "total": 226.2,
-    "margen_apuesta": 7.3,
-    "total_apuesta": 226.6,
-    "pin_spread_local": -6.0,
-    "pin_total": 227.0,
-    "sigma_margen": 14.1,
-    "sigma_total": 19.1
-   }
-  },
-  {
-   "id": "08eea00093454e2dd82966653810392e",
-   "inicio": "2026-12-03T01:10:00+00:00",
-   "local": "OKC",
-   "visita": "BKN",
-   "lados": [
-    {
-     "equipo": "BKN",
-     "local": false,
-     "modelo": 19.6,
-     "mercado": 19.2,
-     "momio": 420,
-     "casa": "típica (30 casas)",
-     "pinnacle": 408,
-     "ev": 0.9,
-     "prob": 19.4,
-     "estado": "nada",
-     "monto": 0,
-     "bajas": []
-    },
-    {
-     "equipo": "OKC",
-     "local": true,
-     "modelo": 80.4,
-     "mercado": 80.8,
-     "momio": -580,
-     "casa": "típica (30 casas)",
-     "pinnacle": -482,
-     "ev": -5.5,
-     "prob": 80.6,
-     "estado": "nada",
-     "monto": 0,
-     "bajas": []
-    }
-   ],
-   "puntos": [
-    {
-     "mercado": "spreads",
-     "lado": "V",
-     "texto": "BKN +12",
-     "modelo": 53.2,
-     "mercado_pct": 50.9,
-     "momio": -110,
-     "casa": "típica (10 casas)",
-     "ev": -1.4,
-     "estado": "nada",
-     "monto": 0
-    },
-    {
-     "mercado": "spreads",
-     "lado": "L",
-     "texto": "OKC -12",
-     "modelo": 46.8,
-     "mercado_pct": 49.1,
-     "momio": -108,
-     "casa": "típica (10 casas)",
-     "ev": -6.6,
-     "estado": "nada",
-     "monto": 0
-    },
-    {
-     "mercado": "totals",
-     "lado": "Over",
-     "texto": "Over 223.5",
-     "modelo": 55.7,
-     "mercado_pct": 51.5,
-     "momio": -110,
-     "casa": "típica (12 casas)",
-     "ev": -1.2,
-     "estado": "nada",
-     "monto": 0
-    },
-    {
-     "mercado": "totals",
-     "lado": "Under",
-     "texto": "Under 223.5",
-     "modelo": 44.3,
-     "mercado_pct": 48.5,
-     "momio": -110,
-     "casa": "típica (12 casas)",
-     "ev": -7.9,
-     "estado": "nada",
-     "monto": 0
-    }
-   ],
-   "justo": [
-    {
-     "mercado": "h2h",
-     "lado": "BKN",
-     "linea": null,
-     "prob": 0.192,
-     "minimo": 432,
-     "justo": 421
-    },
-    {
-     "mercado": "h2h",
-     "lado": "OKC",
-     "linea": null,
-     "prob": 0.808,
-     "minimo": -381,
-     "justo": -420
-    },
-    {
-     "mercado": "spreads",
-     "lado": "BKN",
-     "linea": 12.0,
-     "prob": 0.5093,
-     "minimo": 101,
-     "justo": -103
-    },
-    {
-     "mercado": "spreads",
-     "lado": "OKC",
-     "linea": -12.0,
-     "prob": 0.4907,
-     "minimo": 108,
-     "justo": 104
-    },
-    {
-     "mercado": "totals",
-     "lado": "Over",
-     "linea": 223.0,
-     "prob": 0.5148,
-     "minimo": -101,
-     "justo": -106
-    },
-    {
-     "mercado": "totals",
-     "lado": "Under",
-     "linea": 223.0,
-     "prob": 0.4852,
-     "minimo": 111,
-     "justo": 107
-    }
-   ],
-   "proyeccion": {
-    "margen_local": 10.9,
-    "total": 225.7,
-    "margen_apuesta": 11.4,
-    "total_apuesta": 224.3,
-    "pin_spread_local": -12.0,
-    "pin_total": 223.0,
-    "sigma_margen": 14.1,
-    "sigma_total": 19.1
-   }
-  },
-  {
-   "id": "f329f72e7960849140f1eff6f520faec",
-   "inicio": "2026-12-03T01:10:00+00:00",
-   "local": "DAL",
-   "visita": "ORL",
-   "lados": [
-    {
-     "equipo": "ORL",
-     "local": false,
-     "modelo": 43.4,
-     "mercado": 49.5,
-     "momio": -107,
-     "casa": "típica (30 casas)",
-     "pinnacle": -102,
-     "ev": -10.3,
-     "prob": 46.5,
-     "estado": "nada",
-     "monto": 0,
-     "bajas": []
-    },
-    {
-     "equipo": "DAL",
-     "local": true,
-     "modelo": 56.6,
-     "mercado": 50.5,
-     "momio": -114,
-     "casa": "típica (30 casas)",
-     "pinnacle": -106,
-     "ev": 0.5,
-     "prob": 53.5,
-     "estado": "nada",
-     "monto": 0,
-     "bajas": []
-    }
-   ],
-   "puntos": [
-    {
-     "mercado": "spreads",
-     "lado": "V",
-     "texto": "ORL +1",
-     "modelo": 47.2,
-     "mercado_pct": 50.9,
-     "momio": -112,
-     "casa": "típica (10 casas)",
-     "ev": -7.9,
-     "estado": "nada",
-     "monto": 0
-    },
-    {
-     "mercado": "spreads",
-     "lado": "L",
-     "texto": "DAL -1",
-     "modelo": 52.8,
-     "mercado_pct": 49.1,
-     "momio": -105,
-     "casa": "típica (10 casas)",
-     "ev": 0.3,
-     "estado": "nada",
-     "monto": 0
-    },
-    {
-     "mercado": "totals",
-     "lado": "Over",
-     "texto": "Over 218.5",
-     "modelo": 59.9,
-     "mercado_pct": 50.0,
-     "momio": -111,
-     "casa": "típica (15 casas)",
-     "ev": 2.4,
-     "estado": "nada",
-     "monto": 0
-    },
-    {
-     "mercado": "totals",
-     "lado": "Under",
-     "texto": "Under 218.5",
-     "modelo": 40.1,
-     "mercado_pct": 50.0,
-     "momio": -110,
-     "casa": "típica (15 casas)",
-     "ev": -11.9,
-     "estado": "nada",
-     "monto": 0
-    }
-   ],
-   "justo": [
-    {
-     "mercado": "h2h",
-     "lado": "DAL",
-     "linea": null,
-     "prob": 0.5047,
-     "minimo": 103,
-     "justo": -101
-    },
-    {
-     "mercado": "h2h",
-     "lado": "ORL",
-     "linea": null,
-     "prob": 0.4953,
-     "minimo": 106,
-     "justo": 102
-    },
-    {
-     "mercado": "spreads",
-     "lado": "DAL",
-     "linea": -1.0,
-     "prob": 0.4907,
-     "minimo": 108,
-     "justo": 104
-    },
-    {
-     "mercado": "spreads",
-     "lado": "ORL",
-     "linea": 1.0,
-     "prob": 0.5093,
-     "minimo": 101,
-     "justo": -103
-    },
-    {
-     "mercado": "totals",
-     "lado": "Over",
-     "linea": 218.0,
-     "prob": 0.5,
-     "minimo": 104,
-     "justo": 100
-    },
-    {
-     "mercado": "totals",
-     "lado": "Under",
-     "linea": 218.0,
-     "prob": 0.5,
-     "minimo": 104,
-     "justo": 100
-    }
-   ],
-   "proyeccion": {
-    "margen_local": 2.0,
-    "total": 222.7,
-    "margen_apuesta": 1.5,
-    "total_apuesta": 220.4,
-    "pin_spread_local": -1.0,
-    "pin_total": 218.0,
-    "sigma_margen": 14.1,
-    "sigma_total": 19.1
-   }
-  },
-  {
-   "id": "f2b7cc0c36071ee24feaa580d5eb84d5",
-   "inicio": "2026-12-03T01:10:00+00:00",
-   "local": "NOP",
-   "visita": "LAL",
-   "lados": [
-    {
-     "equipo": "LAL",
-     "local": false,
-     "modelo": 78.6,
-     "mercado": 73.7,
-     "momio": -336,
-     "casa": "típica (30 casas)",
-     "pinnacle": -308,
-     "ev": -1.2,
-     "prob": 76.2,
-     "estado": "nada",
-     "monto": 0,
-     "bajas": []
-    },
-    {
-     "equipo": "NOP",
-     "local": true,
-     "modelo": 21.4,
-     "mercado": 26.3,
-     "momio": 260,
-     "casa": "típica (30 casas)",
-     "pinnacle": 272,
-     "ev": -14.1,
-     "prob": 23.8,
-     "estado": "nada",
-     "monto": 0,
-     "bajas": []
-    }
-   ],
-   "puntos": [
-    {
-     "mercado": "spreads",
-     "lado": "V",
-     "texto": "LAL -8.5",
-     "modelo": 53.6,
-     "mercado_pct": 48.4,
-     "momio": -110,
-     "casa": "típica (18 casas)",
-     "ev": -1.1,
-     "estado": "nada",
-     "monto": 0
-    },
-    {
-     "mercado": "spreads",
-     "lado": "L",
-     "texto": "NOP +8.5",
-     "modelo": 46.4,
-     "mercado_pct": 51.6,
-     "momio": -110,
-     "casa": "típica (18 casas)",
-     "ev": -8.0,
-     "estado": "nada",
-     "monto": 0
-    },
-    {
-     "mercado": "totals",
-     "lado": "Over",
-     "texto": "Over 230.5",
-     "modelo": 50.4,
-     "mercado_pct": 52.2,
-     "momio": -110,
-     "casa": "típica (19 casas)",
-     "ev": -8.2,
-     "estado": "nada",
-     "monto": 0
-    },
-    {
-     "mercado": "totals",
-     "lado": "Under",
-     "texto": "Under 230.5",
-     "modelo": 49.6,
-     "mercado_pct": 47.8,
-     "momio": -110,
-     "casa": "típica (19 casas)",
-     "ev": -0.9,
-     "estado": "nada",
-     "monto": 0
-    }
-   ],
-   "justo": [
-    {
-     "mercado": "h2h",
-     "lado": "LAL",
-     "linea": null,
-     "prob": 0.7374,
-     "minimo": -260,
-     "justo": -280
-    },
-    {
-     "mercado": "h2h",
-     "lado": "NOP",
-     "linea": null,
-     "prob": 0.2626,
-     "minimo": 289,
-     "justo": 281
-    },
-    {
-     "mercado": "spreads",
-     "lado": "LAL",
-     "linea": -8.5,
-     "prob": 0.4838,
-     "minimo": 111,
-     "justo": 107
-    },
-    {
-     "mercado": "spreads",
-     "lado": "NOP",
-     "linea": 8.5,
-     "prob": 0.5162,
-     "minimo": -102,
-     "justo": -106
-    },
-    {
-     "mercado": "totals",
-     "lado": "Over",
-     "linea": 229.5,
-     "prob": 0.5216,
-     "minimo": -104,
-     "justo": -109
-    },
-    {
-     "mercado": "totals",
-     "lado": "Under",
-     "linea": 229.5,
-     "prob": 0.4784,
-     "minimo": 114,
-     "justo": 110
-    }
-   ],
-   "proyeccion": {
-    "margen_local": -9.8,
-    "total": 229.7,
-    "margen_apuesta": -9.1,
-    "total_apuesta": 229.6,
-    "pin_spread_local": 8.5,
-    "pin_total": 229.5,
-    "sigma_margen": 14.1,
-    "sigma_total": 19.1
-   }
-  },
-  {
-   "id": "4e780cd917acc3de4a557ee4e415de25",
-   "inicio": "2026-12-03T01:10:00+00:00",
-   "local": "MIL",
-   "visita": "NYK",
-   "lados": [
-    {
-     "equipo": "NYK",
-     "local": false,
-     "modelo": 70.5,
-     "mercado": 72.7,
-     "momio": -307,
-     "casa": "típica (30 casas)",
-     "pinnacle": -297,
-     "ev": -5.1,
-     "prob": 71.6,
-     "estado": "nada",
-     "monto": 0,
-     "bajas": []
-    },
-    {
-     "equipo": "MIL",
-     "local": true,
-     "modelo": 29.5,
-     "mercado": 27.3,
-     "momio": 240,
-     "casa": "típica (30 casas)",
-     "pinnacle": 256,
-     "ev": -3.5,
-     "prob": 28.4,
-     "estado": "nada",
-     "monto": 0,
-     "bajas": []
-    }
-   ],
-   "puntos": [
-    {
-     "mercado": "spreads",
-     "lado": "V",
-     "texto": "NYK -7.5",
-     "modelo": 44.5,
-     "mercado_pct": 51.4,
-     "momio": -115,
-     "casa": "típica (17 casas)",
-     "ev": -11.7,
-     "estado": "nada",
-     "monto": 0
-    },
-    {
-     "mercado": "spreads",
-     "lado": "L",
-     "texto": "MIL +7.5",
-     "modelo": 55.5,
-     "mercado_pct": 48.6,
-     "momio": -108,
-     "casa": "típica (17 casas)",
-     "ev": 1.6,
-     "estado": "nada",
-     "monto": 0
-    },
-    {
-     "mercado": "totals",
-     "lado": "Over",
-     "texto": "Over 223.5",
-     "modelo": 48.6,
-     "mercado_pct": 50.2,
-     "momio": -111,
-     "casa": "típica (16 casas)",
-     "ev": -4.3,
-     "estado": "nada",
-     "monto": 0
-    },
-    {
-     "mercado": "totals",
-     "lado": "Under",
-     "texto": "Under 223.5",
-     "modelo": 51.4,
-     "mercado_pct": 49.8,
-     "momio": -110,
-     "casa": "típica (16 casas)",
-     "ev": -5.2,
-     "estado": "nada",
-     "monto": 0
-    }
-   ],
-   "justo": [
-    {
-     "mercado": "h2h",
-     "lado": "MIL",
-     "linea": null,
-     "prob": 0.273,
-     "minimo": 274,
-     "justo": 267
-    },
-    {
-     "mercado": "h2h",
-     "lado": "NYK",
-     "linea": null,
-     "prob": 0.727,
-     "minimo": -248,
-     "justo": -266
-    },
-    {
-     "mercado": "spreads",
-     "lado": "MIL",
-     "linea": 7.5,
-     "prob": 0.4861,
-     "minimo": 110,
-     "justo": 106
-    },
-    {
-     "mercado": "spreads",
-     "lado": "NYK",
-     "linea": -7.5,
-     "prob": 0.5139,
-     "minimo": -101,
-     "justo": -105
-    },
-    {
-     "mercado": "totals",
-     "lado": "Over",
-     "linea": 224.0,
-     "prob": 0.5023,
-     "minimo": 104,
-     "justo": -100
-    },
-    {
-     "mercado": "totals",
-     "lado": "Under",
-     "linea": 224.0,
-     "prob": 0.4977,
-     "minimo": 105,
-     "justo": 101
-    }
-   ],
-   "proyeccion": {
-    "margen_local": -5.6,
-    "total": 223.3,
-    "margen_apuesta": -6.5,
-    "total_apuesta": 223.7,
-    "pin_spread_local": 7.5,
-    "pin_total": 224.0,
-    "sigma_margen": 14.1,
-    "sigma_total": 19.1
-   }
-  },
-  {
-   "id": "f25c768a00d5a173b1e5e22a7176427c",
-   "inicio": "2026-12-03T01:10:00+00:00",
-   "local": "SAS",
-   "visita": "TOR",
-   "lados": [
-    {
-     "equipo": "TOR",
-     "local": false,
-     "modelo": 21.0,
-     "mercado": 13.9,
-     "momio": 594,
-     "casa": "típica (30 casas)",
-     "pinnacle": 588,
-     "ev": 21.0,
-     "prob": 17.5,
-     "estado": "nada",
-     "monto": 0,
-     "bajas": []
-    },
-    {
-     "equipo": "SAS",
-     "local": true,
-     "modelo": 79.0,
-     "mercado": 86.1,
-     "momio": -900,
-     "casa": "típica (30 casas)",
-     "pinnacle": -898,
-     "ev": -8.3,
-     "prob": 82.5,
-     "estado": "nada",
-     "monto": 0,
-     "bajas": []
-    }
-   ],
-   "puntos": [
-    {
-     "mercado": "spreads",
-     "lado": "V",
-     "texto": "TOR +15.5",
-     "modelo": 63.6,
-     "mercado_pct": 50.9,
-     "momio": -114,
-     "casa": "típica (14 casas)",
-     "ev": 6.8,
-     "estado": "sospechosa",
-     "monto": 0
-    },
-    {
-     "mercado": "spreads",
-     "lado": "L",
-     "texto": "SAS -15.5",
-     "modelo": 36.4,
-     "mercado_pct": 49.1,
-     "momio": -108,
-     "casa": "típica (14 casas)",
-     "ev": -17.0,
-     "estado": "sospechosa",
-     "monto": 0
-    },
-    {
-     "mercado": "totals",
-     "lado": "Over",
-     "texto": "Over 214.5",
-     "modelo": 70.8,
-     "mercado_pct": 50.7,
-     "momio": -110,
-     "casa": "típica (16 casas)",
-     "ev": 13.7,
-     "estado": "sospechosa",
-     "monto": 0
-    },
-    {
-     "mercado": "totals",
-     "lado": "Under",
-     "texto": "Under 214.5",
-     "modelo": 29.2,
-     "mercado_pct": 49.3,
-     "momio": -112,
-     "casa": "típica (16 casas)",
-     "ev": -23.5,
-     "estado": "sospechosa",
-     "monto": 0
-    }
-   ],
-   "justo": [
-    {
-     "mercado": "h2h",
-     "lado": "SAS",
-     "linea": null,
-     "prob": 0.8609,
-     "minimo": -541,
-     "justo": -619
-    },
-    {
-     "mercado": "h2h",
-     "lado": "TOR",
-     "linea": null,
-     "prob": 0.1391,
-     "minimo": 634,
-     "justo": 620
-    },
-    {
-     "mercado": "spreads",
-     "lado": "SAS",
-     "linea": -15.5,
-     "prob": 0.4908,
-     "minimo": 108,
-     "justo": 104
-    },
-    {
-     "mercado": "spreads",
-     "lado": "TOR",
-     "linea": 15.5,
-     "prob": 0.5092,
-     "minimo": 101,
-     "justo": -103
-    },
-    {
-     "mercado": "totals",
-     "lado": "Over",
-     "linea": 214.0,
-     "prob": 0.5068,
-     "minimo": 102,
-     "justo": -102
-    },
-    {
-     "mercado": "totals",
-     "lado": "Under",
-     "linea": 214.0,
-     "prob": 0.4932,
-     "minimo": 107,
-     "justo": 103
-    }
-   ],
-   "proyeccion": {
-    "margen_local": 10.6,
-    "total": 224.2,
-    "margen_apuesta": 13.1,
-    "total_apuesta": 219.1,
-    "pin_spread_local": -15.5,
-    "pin_total": 214.0,
-    "sigma_margen": 14.1,
-    "sigma_total": 19.1
-   }
-  },
-  {
-   "id": "be2d10da3652e53c2cbb8a42c29a9e3e",
-   "inicio": "2026-12-03T02:10:00+00:00",
-   "local": "PHX",
-   "visita": "SAC",
-   "lados": [
-    {
-     "equipo": "SAC",
-     "local": false,
-     "modelo": 24.2,
-     "mercado": 24.9,
-     "momio": 280,
-     "casa": "típica (30 casas)",
-     "pinnacle": 288,
-     "ev": -6.8,
-     "prob": 24.5,
-     "estado": "nada",
-     "monto": 0,
-     "bajas": []
-    },
-    {
-     "equipo": "PHX",
-     "local": true,
-     "modelo": 75.8,
-     "mercado": 75.1,
-     "momio": -360,
-     "casa": "típica (30 casas)",
-     "pinnacle": -352,
-     "ev": -3.6,
-     "prob": 75.5,
-     "estado": "nada",
-     "monto": 0,
-     "bajas": []
-    }
-   ],
-   "puntos": [
-    {
-     "mercado": "spreads",
-     "lado": "V",
-     "texto": "SAC +9.5",
-     "modelo": 52.4,
-     "mercado_pct": 50.7,
-     "momio": -113,
-     "casa": "típica (16 casas)",
-     "ev": -3.5,
-     "estado": "nada",
-     "monto": 0
-    },
-    {
-     "mercado": "spreads",
-     "lado": "L",
-     "texto": "PHX -9.5",
-     "modelo": 47.6,
-     "mercado_pct": 49.3,
-     "momio": -107,
-     "casa": "típica (16 casas)",
-     "ev": -5.8,
-     "estado": "nada",
-     "monto": 0
-    },
-    {
-     "mercado": "totals",
-     "lado": "Over",
-     "texto": "Over 221.5",
-     "modelo": 59.1,
-     "mercado_pct": 49.1,
-     "momio": -110,
-     "casa": "típica (21 casas)",
-     "ev": 4.2,
-     "estado": "nada",
-     "monto": 0
-    },
-    {
-     "mercado": "totals",
-     "lado": "Under",
-     "texto": "Under 221.5",
-     "modelo": 40.9,
-     "mercado_pct": 50.9,
-     "momio": -110,
-     "casa": "típica (21 casas)",
-     "ev": -13.3,
-     "estado": "nada",
-     "monto": 0
-    }
-   ],
-   "justo": [
-    {
-     "mercado": "h2h",
-     "lado": "PHX",
-     "linea": null,
-     "prob": 0.7513,
-     "minimo": -279,
-     "justo": -302
-    },
-    {
-     "mercado": "h2h",
-     "lado": "SAC",
-     "linea": null,
-     "prob": 0.2487,
-     "minimo": 311,
-     "justo": 303
-    },
-    {
-     "mercado": "spreads",
-     "lado": "PHX",
-     "linea": -9.5,
-     "prob": 0.4931,
-     "minimo": 107,
-     "justo": 103
-    },
-    {
-     "mercado": "spreads",
-     "lado": "SAC",
-     "linea": 9.5,
-     "prob": 0.5069,
-     "minimo": 102,
-     "justo": -102
-    },
-    {
-     "mercado": "totals",
-     "lado": "Over",
-     "linea": 221.5,
-     "prob": 0.491,
-     "minimo": 108,
-     "justo": 104
-    },
-    {
-     "mercado": "totals",
-     "lado": "Under",
-     "linea": 221.5,
-     "prob": 0.509,
-     "minimo": 101,
-     "justo": -103
-    }
-   ],
-   "proyeccion": {
-    "margen_local": 8.6,
-    "total": 225.9,
-    "margen_apuesta": 9.1,
-    "total_apuesta": 223.7,
-    "pin_spread_local": -9.5,
-    "pin_total": 221.5,
-    "sigma_margen": 14.1,
-    "sigma_total": 19.1
-   }
-  },
-  {
-   "id": "5766d2e354a9bec31d848846edcf899e",
-   "inicio": "2026-12-03T03:40:00+00:00",
-   "local": "LAC",
-   "visita": "MIN",
-   "lados": [
-    {
-     "equipo": "MIN",
-     "local": false,
-     "modelo": 77.7,
-     "mercado": 61.7,
-     "momio": -182,
-     "casa": "típica (30 casas)",
-     "pinnacle": -175,
-     "ev": 8.0,
-     "prob": 69.7,
-     "estado": "sospechosa",
-     "monto": 0,
-     "bajas": []
-    },
-    {
-     "equipo": "LAC",
-     "local": true,
-     "modelo": 22.3,
-     "mercado": 38.3,
-     "momio": 153,
-     "casa": "típica (30 casas)",
-     "pinnacle": 153,
-     "ev": -23.4,
-     "prob": 30.3,
-     "estado": "sospechosa",
-     "monto": 0,
-     "bajas": []
-    }
-   ],
-   "puntos": [
-    {
-     "mercado": "spreads",
-     "lado": "V",
-     "texto": "MIN -4.5",
-     "modelo": 60.2,
-     "mercado_pct": 47.9,
-     "momio": -111,
-     "casa": "típica (19 casas)",
-     "ev": 7.2,
-     "estado": "sospechosa",
-     "monto": 0
-    },
-    {
-     "mercado": "spreads",
-     "lado": "L",
-     "texto": "LAC +4.5",
-     "modelo": 39.8,
-     "mercado_pct": 52.1,
-     "momio": -108,
-     "casa": "típica (19 casas)",
-     "ev": -16.0,
-     "estado": "sospechosa",
-     "monto": 0
-    },
-    {
-     "mercado": "totals",
-     "lado": "Over",
-     "texto": "Over 216.5",
-     "modelo": 65.5,
-     "mercado_pct": 51.6,
-     "momio": -110,
-     "casa": "típica (17 casas)",
-     "ev": 8.3,
-     "estado": "sospechosa",
-     "monto": 0
-    },
-    {
-     "mercado": "totals",
-     "lado": "Under",
-     "texto": "Under 216.5",
-     "modelo": 34.5,
-     "mercado_pct": 48.4,
-     "momio": -112,
-     "casa": "típica (17 casas)",
-     "ev": -18.0,
-     "estado": "sospechosa",
-     "monto": 0
-    }
-   ],
-   "justo": [
-    {
-     "mercado": "h2h",
-     "lado": "LAC",
-     "linea": null,
-     "prob": 0.3831,
-     "minimo": 167,
-     "justo": 162
-    },
-    {
-     "mercado": "h2h",
-     "lado": "MIN",
-     "linea": null,
-     "prob": 0.6169,
-     "minimo": -153,
-     "justo": -160
-    },
-    {
-     "mercado": "spreads",
-     "lado": "LAC",
-     "linea": 5.0,
-     "prob": 0.5206,
-     "minimo": -104,
-     "justo": -108
-    },
-    {
-     "mercado": "spreads",
-     "lado": "MIN",
-     "linea": -5.0,
-     "prob": 0.4794,
-     "minimo": 113,
-     "justo": 109
-    },
-    {
-     "mercado": "totals",
-     "lado": "Over",
-     "linea": 216.0,
-     "prob": 0.5158,
-     "minimo": -102,
-     "justo": -106
-    },
-    {
-     "mercado": "totals",
-     "lado": "Under",
-     "linea": 216.0,
-     "prob": 0.4842,
-     "minimo": 111,
-     "justo": 107
-    }
-   ],
-   "proyeccion": {
-    "margen_local": -8.5,
-    "total": 223.4,
-    "margen_apuesta": -6.8,
-    "total_apuesta": 219.7,
-    "pin_spread_local": 5.0,
-    "pin_total": 216.0,
-    "sigma_margen": 14.1,
-    "sigma_total": 19.1
-   }
-  },
-  {
    "id": "8710b631f69438db26a552b01d05929e",
    "inicio": "2026-12-04T00:40:00+00:00",
    "local": "MIA",
@@ -1628,28 +22,28 @@
     {
      "equipo": "WAS",
      "local": false,
-     "modelo": 18.4,
-     "mercado": null,
-     "momio": 355,
-     "casa": "típica (10 casas)",
-     "pinnacle": null,
-     "ev": -16.2,
-     "prob": 18.4,
-     "estado": "sinref",
+     "modelo": 18.5,
+     "mercado": 21.8,
+     "momio": 346,
+     "casa": "típica (30 casas)",
+     "pinnacle": 346,
+     "ev": -10.4,
+     "prob": 20.1,
+     "estado": "nada",
      "monto": 0,
      "bajas": []
     },
     {
      "equipo": "MIA",
      "local": true,
-     "modelo": 81.6,
-     "mercado": null,
-     "momio": -568,
-     "casa": "típica (10 casas)",
-     "pinnacle": null,
-     "ev": -4.1,
-     "prob": 81.6,
-     "estado": "sinref",
+     "modelo": 81.5,
+     "mercado": 78.2,
+     "momio": -475,
+     "casa": "típica (30 casas)",
+     "pinnacle": -417,
+     "ev": -3.3,
+     "prob": 79.9,
+     "estado": "nada",
      "monto": 0,
      "bajas": []
     }
@@ -1659,59 +53,351 @@
      "mercado": "spreads",
      "lado": "V",
      "texto": "WAS +10.5",
-     "modelo": 46.8,
-     "mercado_pct": null,
+     "modelo": 46.9,
+     "mercado_pct": 50.5,
      "momio": -110,
-     "casa": "típica (6 casas)",
-     "ev": -10.7,
-     "estado": "sinref",
+     "casa": "típica (22 casas)",
+     "ev": -7.5,
+     "estado": "nada",
      "monto": 0
     },
     {
      "mercado": "spreads",
      "lado": "L",
      "texto": "MIA -10.5",
-     "modelo": 53.2,
-     "mercado_pct": null,
+     "modelo": 53.1,
+     "mercado_pct": 49.5,
      "momio": -110,
-     "casa": "típica (6 casas)",
-     "ev": 1.6,
-     "estado": "sinref",
+     "casa": "típica (22 casas)",
+     "ev": -1.6,
+     "estado": "nada",
      "monto": 0
     },
     {
      "mercado": "totals",
      "lado": "Over",
      "texto": "Over 231.5",
-     "modelo": 45.1,
-     "mercado_pct": null,
+     "modelo": 47.0,
+     "mercado_pct": 51.5,
      "momio": -110,
-     "casa": "típica (5 casas)",
-     "ev": -13.8,
-     "estado": "sinref",
+     "casa": "típica (12 casas)",
+     "ev": -11.4,
+     "estado": "nada",
      "monto": 0
     },
     {
      "mercado": "totals",
      "lado": "Under",
      "texto": "Under 231.5",
-     "modelo": 54.9,
+     "modelo": 53.0,
+     "mercado_pct": 48.5,
+     "momio": -111,
+     "casa": "típica (12 casas)",
+     "ev": 1.6,
+     "estado": "nada",
+     "monto": 0
+    }
+   ],
+   "justo": [
+    {
+     "mercado": "h2h",
+     "lado": "MIA",
+     "linea": null,
+     "prob": 0.7825,
+     "minimo": -329,
+     "justo": -359
+    },
+    {
+     "mercado": "h2h",
+     "lado": "WAS",
+     "linea": null,
+     "prob": 0.2175,
+     "minimo": 369,
+     "justo": 360
+    },
+    {
+     "mercado": "spreads",
+     "lado": "MIA",
+     "linea": -10.5,
+     "prob": 0.4954,
+     "minimo": 106,
+     "justo": 102
+    },
+    {
+     "mercado": "spreads",
+     "lado": "WAS",
+     "linea": 10.5,
+     "prob": 0.5046,
+     "minimo": 103,
+     "justo": -101
+    },
+    {
+     "mercado": "totals",
+     "lado": "Over",
+     "linea": 230.5,
+     "prob": 0.5148,
+     "minimo": -101,
+     "justo": -106
+    },
+    {
+     "mercado": "totals",
+     "lado": "Under",
+     "linea": 230.5,
+     "prob": 0.4852,
+     "minimo": 111,
+     "justo": 107
+    }
+   ],
+   "proyeccion": {
+    "margen_local": 11.6,
+    "total": 229.1,
+    "margen_apuesta": 11.1,
+    "total_apuesta": 229.8,
+    "pin_spread_local": -10.5,
+    "pin_total": 230.5,
+    "sigma_margen": 14.1,
+    "sigma_total": 19.1
+   }
+  },
+  {
+   "id": "3501807d08043d51846c1b0560635af4",
+   "inicio": "2026-12-04T01:10:00+00:00",
+   "local": "CHI",
+   "visita": "CLE",
+   "lados": [
+    {
+     "equipo": "CLE",
+     "local": false,
+     "modelo": 50.1,
+     "mercado": null,
+     "momio": -179,
+     "casa": "típica (29 casas)",
+     "pinnacle": null,
+     "ev": -21.9,
+     "prob": 50.1,
+     "estado": "sinref",
+     "monto": 0,
+     "bajas": []
+    },
+    {
+     "equipo": "CHI",
+     "local": true,
+     "modelo": 49.9,
+     "mercado": null,
+     "momio": 148,
+     "casa": "típica (29 casas)",
+     "pinnacle": null,
+     "ev": 23.8,
+     "prob": 49.9,
+     "estado": "sinref",
+     "monto": 0,
+     "bajas": []
+    }
+   ],
+   "puntos": [
+    {
+     "mercado": "spreads",
+     "lado": "V",
+     "texto": "CLE -4.5",
+     "modelo": 37.1,
      "mercado_pct": null,
-     "momio": -110,
-     "casa": "típica (5 casas)",
-     "ev": 4.7,
+     "momio": -107,
+     "casa": "típica (15 casas)",
+     "ev": -28.3,
+     "estado": "sinref",
+     "monto": 0
+    },
+    {
+     "mercado": "spreads",
+     "lado": "L",
+     "texto": "CHI +4.5",
+     "modelo": 62.9,
+     "mercado_pct": null,
+     "momio": -115,
+     "casa": "típica (15 casas)",
+     "ev": 17.7,
+     "estado": "sinref",
+     "monto": 0
+    },
+    {
+     "mercado": "totals",
+     "lado": "Over",
+     "texto": "Over 235.5",
+     "modelo": 45.0,
+     "mercado_pct": null,
+     "momio": -115,
+     "casa": "típica (16 casas)",
+     "ev": -16.1,
+     "estado": "sinref",
+     "monto": 0
+    },
+    {
+     "mercado": "totals",
+     "lado": "Under",
+     "texto": "Under 235.5",
+     "modelo": 55.0,
+     "mercado_pct": null,
+     "momio": -109,
+     "casa": "típica (16 casas)",
+     "ev": 5.3,
      "estado": "sinref",
      "monto": 0
     }
    ],
    "justo": [],
    "proyeccion": {
-    "margen_local": 11.6,
-    "total": 229.2,
-    "margen_apuesta": 11.6,
-    "total_apuesta": 229.2,
+    "margen_local": 0.1,
+    "total": 233.1,
+    "margen_apuesta": 0.1,
+    "total_apuesta": 233.1,
     "pin_spread_local": null,
     "pin_total": null,
+    "sigma_margen": 14.1,
+    "sigma_total": 19.1
+   }
+  },
+  {
+   "id": "c2d0bca6e7481862bbe33b6af92850ed",
+   "inicio": "2026-12-04T03:10:00+00:00",
+   "local": "POR",
+   "visita": "UTA",
+   "lados": [
+    {
+     "equipo": "UTA",
+     "local": false,
+     "modelo": 17.9,
+     "mercado": 21.6,
+     "momio": 330,
+     "casa": "típica (30 casas)",
+     "pinnacle": 348,
+     "ev": -14.9,
+     "prob": 19.8,
+     "estado": "nada",
+     "monto": 0,
+     "bajas": []
+    },
+    {
+     "equipo": "POR",
+     "local": true,
+     "modelo": 82.1,
+     "mercado": 78.4,
+     "momio": -440,
+     "casa": "típica (30 casas)",
+     "pinnacle": -421,
+     "ev": -1.6,
+     "prob": 80.2,
+     "estado": "nada",
+     "monto": 0,
+     "bajas": []
+    }
+   ],
+   "puntos": [
+    {
+     "mercado": "spreads",
+     "lado": "V",
+     "texto": "UTA +10.5",
+     "modelo": 47.1,
+     "mercado_pct": 49.5,
+     "momio": -110,
+     "casa": "típica (15 casas)",
+     "ev": -7.3,
+     "estado": "nada",
+     "monto": 0
+    },
+    {
+     "mercado": "spreads",
+     "lado": "L",
+     "texto": "POR -10.5",
+     "modelo": 52.9,
+     "mercado_pct": 50.5,
+     "momio": -110,
+     "casa": "típica (15 casas)",
+     "ev": -1.8,
+     "estado": "nada",
+     "monto": 0
+    },
+    {
+     "mercado": "totals",
+     "lado": "Over",
+     "texto": "Over 226.5",
+     "modelo": 48.0,
+     "mercado_pct": 51.8,
+     "momio": -108,
+     "casa": "típica (12 casas)",
+     "ev": -9.9,
+     "estado": "nada",
+     "monto": 0
+    },
+    {
+     "mercado": "totals",
+     "lado": "Under",
+     "texto": "Under 226.5",
+     "modelo": 52.0,
+     "mercado_pct": 48.2,
+     "momio": -114,
+     "casa": "típica (12 casas)",
+     "ev": -0.5,
+     "estado": "nada",
+     "monto": 0
+    }
+   ],
+   "justo": [
+    {
+     "mercado": "h2h",
+     "lado": "POR",
+     "linea": null,
+     "prob": 0.7836,
+     "minimo": -331,
+     "justo": -362
+    },
+    {
+     "mercado": "h2h",
+     "lado": "UTA",
+     "linea": null,
+     "prob": 0.2164,
+     "minimo": 372,
+     "justo": 363
+    },
+    {
+     "mercado": "spreads",
+     "lado": "POR",
+     "linea": -10.5,
+     "prob": 0.5046,
+     "minimo": 103,
+     "justo": -101
+    },
+    {
+     "mercado": "spreads",
+     "lado": "UTA",
+     "linea": 10.5,
+     "prob": 0.4954,
+     "minimo": 106,
+     "justo": 102
+    },
+    {
+     "mercado": "totals",
+     "lado": "Over",
+     "linea": 225.5,
+     "prob": 0.5183,
+     "minimo": -103,
+     "justo": -107
+    },
+    {
+     "mercado": "totals",
+     "lado": "Under",
+     "linea": 225.5,
+     "prob": 0.4817,
+     "minimo": 112,
+     "justo": 108
+    }
+   ],
+   "proyeccion": {
+    "margen_local": 11.5,
+    "total": 224.5,
+    "margen_apuesta": 11.0,
+    "total_apuesta": 225.0,
+    "pin_spread_local": -10.5,
+    "pin_total": 225.5,
     "sigma_margen": 14.1,
     "sigma_total": 19.1
    }
@@ -1725,13 +411,13 @@
     {
      "equipo": "PHI",
      "local": false,
-     "modelo": 39.3,
+     "modelo": 41.6,
      "mercado": null,
-     "momio": -122,
+     "momio": -119,
      "casa": "típica (20 casas)",
      "pinnacle": null,
-     "ev": -28.5,
-     "prob": 39.3,
+     "ev": -23.4,
+     "prob": 41.6,
      "estado": "sinref",
      "monto": 0,
      "bajas": []
@@ -1739,13 +425,13 @@
     {
      "equipo": "ATL",
      "local": true,
-     "modelo": 60.7,
+     "modelo": 58.4,
      "mercado": null,
-     "momio": -102,
+     "momio": -106,
      "casa": "típica (20 casas)",
      "pinnacle": null,
-     "ev": 20.2,
-     "prob": 60.7,
+     "ev": 13.4,
+     "prob": 58.4,
      "estado": "sinref",
      "monto": 0,
      "bajas": []
@@ -1756,11 +442,11 @@
      "mercado": "spreads",
      "lado": "V",
      "texto": "PHI -1.5",
-     "modelo": 37.6,
+     "modelo": 40.0,
      "mercado_pct": null,
-     "momio": -111,
-     "casa": "típica (8 casas)",
-     "ev": -28.5,
+     "momio": -107,
+     "casa": "típica (10 casas)",
+     "ev": -22.8,
      "estado": "sinref",
      "monto": 0
     },
@@ -1768,11 +454,11 @@
      "mercado": "spreads",
      "lado": "L",
      "texto": "ATL +1.5",
-     "modelo": 62.4,
+     "modelo": 60.0,
      "mercado_pct": null,
-     "momio": -105,
-     "casa": "típica (8 casas)",
-     "ev": 21.5,
+     "momio": -110,
+     "casa": "típica (10 casas)",
+     "ev": 14.3,
      "estado": "sinref",
      "monto": 0
     },
@@ -1780,11 +466,11 @@
      "mercado": "totals",
      "lado": "Over",
      "texto": "Over 227.5",
-     "modelo": 0.0,
+     "modelo": 46.9,
      "mercado_pct": null,
      "momio": -110,
-     "casa": "típica (12 casas)",
-     "ev": -100.0,
+     "casa": "típica (15 casas)",
+     "ev": -10.6,
      "estado": "sinref",
      "monto": 0
     },
@@ -1792,21 +478,21 @@
      "mercado": "totals",
      "lado": "Under",
      "texto": "Under 227.5",
-     "modelo": 100.0,
+     "modelo": 53.1,
      "mercado_pct": null,
-     "momio": -110,
-     "casa": "típica (12 casas)",
-     "ev": 90.9,
+     "momio": -111,
+     "casa": "típica (15 casas)",
+     "ev": 1.0,
      "estado": "sinref",
      "monto": 0
     }
    ],
    "justo": [],
    "proyeccion": {
-    "margen_local": 2.9,
-    "total": 60.2,
-    "margen_apuesta": 2.9,
-    "total_apuesta": 60.2,
+    "margen_local": 2.1,
+    "total": 226.0,
+    "margen_apuesta": 2.1,
+    "total_apuesta": 226.0,
     "pin_spread_local": null,
     "pin_total": null,
     "sigma_margen": 14.1,
@@ -1822,13 +508,13 @@
     {
      "equipo": "SAS",
      "local": false,
-     "modelo": 63.5,
+     "modelo": 73.4,
      "mercado": null,
-     "momio": -342,
-     "casa": "típica (20 casas)",
+     "momio": -350,
+     "casa": "típica (21 casas)",
      "pinnacle": null,
-     "ev": -18.0,
-     "prob": 63.5,
+     "ev": -5.6,
+     "prob": 73.4,
      "estado": "sinref",
      "monto": 0,
      "bajas": []
@@ -1836,13 +522,13 @@
     {
      "equipo": "DAL",
      "local": true,
-     "modelo": 36.5,
+     "modelo": 26.6,
      "mercado": null,
-     "momio": 250,
-     "casa": "típica (20 casas)",
+     "momio": 260,
+     "casa": "típica (21 casas)",
      "pinnacle": null,
-     "ev": 28.1,
-     "prob": 36.5,
+     "ev": -4.4,
+     "prob": 26.6,
      "estado": "sinref",
      "monto": 0,
      "bajas": []
@@ -1853,11 +539,11 @@
      "mercado": "spreads",
      "lado": "V",
      "texto": "SAS -8.5",
-     "modelo": 38.9,
+     "modelo": 47.4,
      "mercado_pct": null,
-     "momio": -112,
-     "casa": "típica (6 casas)",
-     "ev": -26.3,
+     "momio": -110,
+     "casa": "típica (14 casas)",
+     "ev": -9.5,
      "estado": "sinref",
      "monto": 0
     },
@@ -1865,11 +551,11 @@
      "mercado": "spreads",
      "lado": "L",
      "texto": "DAL +8.5",
-     "modelo": 61.1,
+     "modelo": 52.6,
      "mercado_pct": null,
-     "momio": -110,
-     "casa": "típica (6 casas)",
-     "ev": 16.6,
+     "momio": -108,
+     "casa": "típica (14 casas)",
+     "ev": 1.1,
      "estado": "sinref",
      "monto": 0
     },
@@ -1877,11 +563,11 @@
      "mercado": "totals",
      "lado": "Over",
      "texto": "Over 222.5",
-     "modelo": 0.0,
+     "modelo": 53.4,
      "mercado_pct": null,
-     "momio": -110,
-     "casa": "típica (12 casas)",
-     "ev": -100.0,
+     "momio": -112,
+     "casa": "típica (17 casas)",
+     "ev": 1.0,
      "estado": "sinref",
      "monto": 0
     },
@@ -1889,21 +575,21 @@
      "mercado": "totals",
      "lado": "Under",
      "texto": "Under 222.5",
-     "modelo": 100.0,
+     "modelo": 46.6,
      "mercado_pct": null,
-     "momio": -110,
-     "casa": "típica (12 casas)",
-     "ev": 90.5,
+     "momio": -109,
+     "casa": "típica (17 casas)",
+     "ev": -10.6,
      "estado": "sinref",
      "monto": 0
     }
    ],
    "justo": [],
    "proyeccion": {
-    "margen_local": -4.5,
-    "total": 60.2,
-    "margen_apuesta": -4.5,
-    "total_apuesta": 60.2,
+    "margen_local": -7.6,
+    "total": 224.1,
+    "margen_apuesta": -7.6,
+    "total_apuesta": 224.1,
     "pin_spread_local": null,
     "pin_total": null,
     "sigma_margen": 14.1,
@@ -1919,13 +605,13 @@
     {
      "equipo": "BOS",
      "local": false,
-     "modelo": 44.6,
+     "modelo": 46.6,
      "mercado": null,
-     "momio": -144,
-     "casa": "típica (20 casas)",
+     "momio": -150,
+     "casa": "típica (21 casas)",
      "pinnacle": null,
-     "ev": -24.5,
-     "prob": 44.6,
+     "ev": -22.4,
+     "prob": 46.6,
      "estado": "sinref",
      "monto": 0,
      "bajas": []
@@ -1933,13 +619,13 @@
     {
      "equipo": "DET",
      "local": true,
-     "modelo": 55.4,
+     "modelo": 53.4,
      "mercado": null,
-     "momio": 114,
-     "casa": "típica (20 casas)",
+     "momio": 120,
+     "casa": "típica (21 casas)",
      "pinnacle": null,
-     "ev": 18.8,
-     "prob": 55.4,
+     "ev": 17.5,
+     "prob": 53.4,
      "estado": "sinref",
      "monto": 0,
      "bajas": []
@@ -1950,11 +636,11 @@
      "mercado": "spreads",
      "lado": "V",
      "texto": "BOS -2.5",
-     "modelo": 38.5,
+     "modelo": 39.8,
      "mercado_pct": null,
-     "momio": -110,
-     "casa": "típica (12 casas)",
-     "ev": -26.5,
+     "momio": -112,
+     "casa": "típica (18 casas)",
+     "ev": -24.7,
      "estado": "sinref",
      "monto": 0
     },
@@ -1962,45 +648,45 @@
      "mercado": "spreads",
      "lado": "L",
      "texto": "DET +2.5",
-     "modelo": 61.5,
+     "modelo": 60.2,
      "mercado_pct": null,
      "momio": -110,
-     "casa": "típica (12 casas)",
-     "ev": 17.4,
+     "casa": "típica (18 casas)",
+     "ev": 15.0,
      "estado": "sinref",
      "monto": 0
     },
     {
      "mercado": "totals",
      "lado": "Over",
-     "texto": "Over 208.5",
-     "modelo": 0.0,
+     "texto": "Over 207.5",
+     "modelo": 71.1,
      "mercado_pct": null,
      "momio": -110,
-     "casa": "típica (11 casas)",
-     "ev": -100.0,
+     "casa": "típica (14 casas)",
+     "ev": 35.7,
      "estado": "sinref",
      "monto": 0
     },
     {
      "mercado": "totals",
      "lado": "Under",
-     "texto": "Under 208.5",
-     "modelo": 100.0,
+     "texto": "Under 207.5",
+     "modelo": 28.9,
      "mercado_pct": null,
      "momio": -110,
-     "casa": "típica (11 casas)",
-     "ev": 90.9,
+     "casa": "típica (14 casas)",
+     "ev": -44.8,
      "estado": "sinref",
      "monto": 0
     }
    ],
    "justo": [],
    "proyeccion": {
-    "margen_local": 1.6,
-    "total": 61.2,
-    "margen_apuesta": 1.6,
-    "total_apuesta": 61.2,
+    "margen_local": 1.1,
+    "total": 218.1,
+    "margen_apuesta": 1.1,
+    "total_apuesta": 218.1,
     "pin_spread_local": null,
     "pin_total": null,
     "sigma_margen": 14.1,
@@ -2016,13 +702,13 @@
     {
      "equipo": "MEM",
      "local": false,
-     "modelo": 28.5,
+     "modelo": 40.0,
      "mercado": null,
      "momio": 160,
-     "casa": "típica (20 casas)",
+     "casa": "típica (21 casas)",
      "pinnacle": null,
-     "ev": -25.9,
-     "prob": 28.5,
+     "ev": 3.9,
+     "prob": 40.0,
      "estado": "sinref",
      "monto": 0,
      "bajas": []
@@ -2030,13 +716,13 @@
     {
      "equipo": "POR",
      "local": true,
-     "modelo": 71.5,
+     "modelo": 60.0,
      "mercado": null,
-     "momio": -226,
-     "casa": "típica (20 casas)",
+     "momio": -205,
+     "casa": "típica (21 casas)",
      "pinnacle": null,
-     "ev": 3.2,
-     "prob": 71.5,
+     "ev": -10.7,
+     "prob": 60.0,
      "estado": "sinref",
      "monto": 0,
      "bajas": []
@@ -2046,24 +732,24 @@
     {
      "mercado": "spreads",
      "lado": "V",
-     "texto": "MEM +5.5",
-     "modelo": 47.4,
+     "texto": "MEM +4.5",
+     "modelo": 52.8,
      "mercado_pct": null,
-     "momio": -114,
-     "casa": "típica (8 casas)",
-     "ev": -11.3,
+     "momio": -105,
+     "casa": "típica (9 casas)",
+     "ev": 3.1,
      "estado": "sinref",
      "monto": 0
     },
     {
      "mercado": "spreads",
      "lado": "L",
-     "texto": "POR -5.5",
-     "modelo": 52.6,
+     "texto": "POR -4.5",
+     "modelo": 47.2,
      "mercado_pct": null,
-     "momio": -105,
-     "casa": "típica (8 casas)",
-     "ev": 2.8,
+     "momio": -115,
+     "casa": "típica (9 casas)",
+     "ev": -11.8,
      "estado": "sinref",
      "monto": 0
     },
@@ -2074,7 +760,7 @@
      "modelo": 0.0,
      "mercado_pct": null,
      "momio": -110,
-     "casa": "típica (11 casas)",
+     "casa": "típica (12 casas)",
      "ev": -100.0,
      "estado": "sinref",
      "monto": 0
@@ -2085,19 +771,19 @@
      "texto": "Under 224.5",
      "modelo": 100.0,
      "mercado_pct": null,
-     "momio": -108,
-     "casa": "típica (11 casas)",
-     "ev": 92.6,
+     "momio": -110,
+     "casa": "típica (12 casas)",
+     "ev": 90.9,
      "estado": "sinref",
      "monto": 0
     }
    ],
    "justo": [],
    "proyeccion": {
-    "margen_local": 6.4,
-    "total": 142.1,
-    "margen_apuesta": 6.4,
-    "total_apuesta": 142.1,
+    "margen_local": 3.5,
+    "total": 142.6,
+    "margen_apuesta": 3.5,
+    "total_apuesta": 142.6,
     "pin_spread_local": null,
     "pin_total": null,
     "sigma_margen": 14.1,
@@ -2109,7 +795,7 @@
   {
    "rank": 1,
    "equipo": "SAS",
-   "elo": 1675
+   "elo": 1680
   },
   {
    "rank": 2,
@@ -2119,22 +805,22 @@
   {
    "rank": 3,
    "equipo": "BOS",
-   "elo": 1631
+   "elo": 1634
   },
   {
    "rank": 4,
    "equipo": "DET",
-   "elo": 1621
+   "elo": 1626
   },
   {
    "rank": 5,
    "equipo": "MIN",
-   "elo": 1620
+   "elo": 1623
   },
   {
    "rank": 6,
    "equipo": "LAL",
-   "elo": 1607
+   "elo": 1610
   },
   {
    "rank": 7,
@@ -2143,63 +829,63 @@
   },
   {
    "rank": 8,
-   "equipo": "ATL",
-   "elo": 1592
-  },
-  {
-   "rank": 9,
    "equipo": "MIA",
    "elo": 1574
   },
   {
+   "rank": 9,
+   "equipo": "ATL",
+   "elo": 1574
+  },
+  {
    "rank": 10,
-   "equipo": "NYK",
-   "elo": 1573
+   "equipo": "PHI",
+   "elo": 1567
   },
   {
    "rank": 11,
-   "equipo": "PHI",
-   "elo": 1555
-  },
-  {
-   "rank": 12,
-   "equipo": "OKC",
+   "equipo": "NYK",
    "elo": 1554
   },
   {
-   "rank": 13,
+   "rank": 12,
    "equipo": "DEN",
-   "elo": 1548
+   "elo": 1536
+  },
+  {
+   "rank": 13,
+   "equipo": "OKC",
+   "elo": 1535
   },
   {
    "rank": 14,
    "equipo": "MEM",
-   "elo": 1519
+   "elo": 1513
   },
   {
    "rank": 15,
-   "equipo": "PHX",
-   "elo": 1499
+   "equipo": "ORL",
+   "elo": 1506
   },
   {
    "rank": 16,
-   "equipo": "TOR",
-   "elo": 1499
+   "equipo": "PHX",
+   "elo": 1505
   },
   {
    "rank": 17,
-   "equipo": "ORL",
-   "elo": 1496
+   "equipo": "TOR",
+   "elo": 1494
   },
   {
    "rank": 18,
-   "equipo": "DAL",
-   "elo": 1495
+   "equipo": "CLE",
+   "elo": 1493
   },
   {
    "rank": 19,
-   "equipo": "CLE",
-   "elo": 1493
+   "equipo": "DAL",
+   "elo": 1485
   },
   {
    "rank": 20,
@@ -2209,7 +895,7 @@
   {
    "rank": 21,
    "equipo": "CHA",
-   "elo": 1451
+   "elo": 1448
   },
   {
    "rank": 22,
@@ -2219,27 +905,27 @@
   {
    "rank": 23,
    "equipo": "LAC",
-   "elo": 1432
+   "elo": 1430
   },
   {
    "rank": 24,
    "equipo": "IND",
-   "elo": 1400
+   "elo": 1418
   },
   {
    "rank": 25,
    "equipo": "NOP",
-   "elo": 1394
+   "elo": 1390
   },
   {
    "rank": 26,
-   "equipo": "UTA",
-   "elo": 1378
+   "equipo": "MIL",
+   "elo": 1382
   },
   {
    "rank": 27,
-   "equipo": "MIL",
-   "elo": 1363
+   "equipo": "UTA",
+   "elo": 1378
   },
   {
    "rank": 28,
@@ -2249,12 +935,12 @@
   {
    "rank": 29,
    "equipo": "BKN",
-   "elo": 1333
+   "elo": 1352
   },
   {
    "rank": 30,
    "equipo": "SAC",
-   "elo": 1311
+   "elo": 1306
   }
  ],
  "historial": [
@@ -4326,6 +3012,72 @@
    "visita": "MIN",
    "pts_local": 104,
    "pts_visita": 113
+  },
+  "3b94066b7b4f0aebb4edf86db90eedfe": {
+   "local": "DET",
+   "visita": "MEM",
+   "pts_local": 97,
+   "pts_visita": 89
+  },
+  "553f927b33101f213f02080af0b0aa8f": {
+   "local": "PHI",
+   "visita": "DEN",
+   "pts_local": 119,
+   "pts_visita": 103
+  },
+  "5facc89070f97fbf6de9a946d1560265": {
+   "local": "BOS",
+   "visita": "CHA",
+   "pts_local": 105,
+   "pts_visita": 99
+  },
+  "08eea00093454e2dd82966653810392e": {
+   "local": "OKC",
+   "visita": "BKN",
+   "pts_local": 111,
+   "pts_visita": 119
+  },
+  "d89cd439ff435e1db83d44923cf86a8b": {
+   "local": "ATL",
+   "visita": "IND",
+   "pts_local": 119,
+   "pts_visita": 127
+  },
+  "f329f72e7960849140f1eff6f520faec": {
+   "local": "DAL",
+   "visita": "ORL",
+   "pts_local": 96,
+   "pts_visita": 104
+  },
+  "f2b7cc0c36071ee24feaa580d5eb84d5": {
+   "local": "NOP",
+   "visita": "LAL",
+   "pts_local": 123,
+   "pts_visita": 129
+  },
+  "4e780cd917acc3de4a557ee4e415de25": {
+   "local": "MIL",
+   "visita": "NYK",
+   "pts_local": 114,
+   "pts_visita": 103
+  },
+  "f25c768a00d5a173b1e5e22a7176427c": {
+   "local": "SAS",
+   "visita": "TOR",
+   "pts_local": 120,
+   "pts_visita": 109
+  },
+  "be2d10da3652e53c2cbb8a42c29a9e3e": {
+   "local": "PHX",
+   "visita": "SAC",
+   "pts_local": 116,
+   "pts_visita": 101
+  },
+  "5766d2e354a9bec31d848846edcf899e": {
+   "local": "LAC",
+   "visita": "MIN",
+   "pts_local": 122,
+   "pts_visita": 124
   }
  },
  "cierres": {
@@ -4360,6 +3112,14 @@
    },
    "spread_local": -1.5,
    "total": 227.5
+  },
+  "08eea00093454e2dd82966653810392e": {
+   "h2h": {
+    "BKN": 0.192,
+    "OKC": 0.808
+   },
+   "spread_local": -12.0,
+   "total": 223.0
   },
   "0afc051c7af2551d2155356da71536b6": {
    "h2h": {
@@ -4569,6 +3329,14 @@
    "spread_local": -8.5,
    "total": 241.5
   },
+  "3b94066b7b4f0aebb4edf86db90eedfe": {
+   "h2h": {
+    "DET": 0.5914,
+    "MEM": 0.4086
+   },
+   "spread_local": -3.5,
+   "total": 215.0
+  },
   "3c082b72aa002131c276ff5e24bada1b": {
    "h2h": {
     "GSW": 0.3351,
@@ -4633,6 +3401,14 @@
    "spread_local": 7.0,
    "total": 227.0
   },
+  "4e780cd917acc3de4a557ee4e415de25": {
+   "h2h": {
+    "MIL": 0.273,
+    "NYK": 0.727
+   },
+   "spread_local": 7.5,
+   "total": 224.0
+  },
   "4f6d199bb67cf3a517a3880fd2f00b26": {
    "h2h": {
     "MIA": 0.5216,
@@ -4649,6 +3425,14 @@
    "spread_local": -6.0,
    "total": 214.0
   },
+  "553f927b33101f213f02080af0b0aa8f": {
+   "h2h": {
+    "DEN": 0.7141,
+    "PHI": 0.2859
+   },
+   "spread_local": 8.0,
+   "total": 228.5
+  },
   "55c3096b11f501ffb6d8bccbb2cd319d": {
    "h2h": {
     "LAL": 0.8626,
@@ -4656,6 +3440,14 @@
    },
    "spread_local": -14.5,
    "total": 229.5
+  },
+  "5766d2e354a9bec31d848846edcf899e": {
+   "h2h": {
+    "LAC": 0.3831,
+    "MIN": 0.6169
+   },
+   "spread_local": 5.0,
+   "total": 216.0
   },
   "5773e80d52d3fba36b11be38ded62790": {
    "h2h": {
@@ -4696,6 +3488,14 @@
    },
    "spread_local": 1.0,
    "total": 216.0
+  },
+  "5facc89070f97fbf6de9a946d1560265": {
+   "h2h": {
+    "BOS": 0.8239,
+    "CHA": 0.1761
+   },
+   "spread_local": -12.5,
+   "total": 205.0
   },
   "5ff20ee6933177d35e4f8c875842a0b4": {
    "h2h": {
@@ -5025,6 +3825,14 @@
    "spread_local": -2.0,
    "total": 227.5
   },
+  "be2d10da3652e53c2cbb8a42c29a9e3e": {
+   "h2h": {
+    "PHX": 0.7513,
+    "SAC": 0.2487
+   },
+   "spread_local": -9.5,
+   "total": 221.5
+  },
   "bed6147c75f3706f25e25f5bdfeaf1ec": {
    "h2h": {
     "CHA": 0.28,
@@ -5080,6 +3888,14 @@
    },
    "spread_local": -2.0,
    "total": 238.5
+  },
+  "d89cd439ff435e1db83d44923cf86a8b": {
+   "h2h": {
+    "ATL": 0.6738,
+    "IND": 0.3262
+   },
+   "spread_local": -6.0,
+   "total": 227.0
   },
   "db2311c331296d3328d71b842167dea4": {
    "h2h": {
@@ -5169,6 +3985,30 @@
    "spread_local": -3.0,
    "total": 226.0
   },
+  "f25c768a00d5a173b1e5e22a7176427c": {
+   "h2h": {
+    "SAS": 0.8609,
+    "TOR": 0.1391
+   },
+   "spread_local": -15.5,
+   "total": 214.0
+  },
+  "f2b7cc0c36071ee24feaa580d5eb84d5": {
+   "h2h": {
+    "LAL": 0.7374,
+    "NOP": 0.2626
+   },
+   "spread_local": 8.5,
+   "total": 229.5
+  },
+  "f329f72e7960849140f1eff6f520faec": {
+   "h2h": {
+    "DAL": 0.5047,
+    "ORL": 0.4953
+   },
+   "spread_local": -1.0,
+   "total": 218.0
+  },
   "f8334b355cf9346d423fa9eb93b425f0": {
    "h2h": {
     "OKC": 0.798,
@@ -5211,18 +4051,18 @@
   }
  },
  "creditos": {
-  "restantes": 472,
-  "usados": 28,
-  "fecha": "2026-12-02T23:45+00:00"
+  "restantes": 464,
+  "usados": 36,
+  "fecha": "2026-12-03T22:47+00:00"
  },
  "comparacion": {
-  "partidos": 98,
-  "brier_modelo": 0.2478,
-  "brier_mercado": 0.2398,
-  "brier_cierre": 0.2398,
-  "acierto_modelo": 60.2,
-  "acierto_mercado": 59.2,
-  "prob_modelo_mejor": 0.095,
+  "partidos": 109,
+  "brier_modelo": 0.2465,
+  "brier_mercado": 0.2422,
+  "brier_cierre": 0.2422,
+  "acierto_modelo": 60.6,
+  "acierto_mercado": 58.7,
+  "prob_modelo_mejor": 0.255,
   "serie": [
    {
     "dia": "2026-11-14",
@@ -5293,6 +4133,11 @@
     "dia": "2026-12-01",
     "dif": 0.008,
     "n": 98
+   },
+   {
+    "dia": "2026-12-02",
+    "dif": 0.00432,
+    "n": 109
    }
   ]
  }
