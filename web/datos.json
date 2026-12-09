@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-08T15:03+00:00",
+ "actualizado": "2026-12-09T02:11+00:00",
  "config": {
   "bankroll": 1000,
   "kelly": 0.25,
@@ -14,198 +14,47 @@
  },
  "proximos": [
   {
-   "id": "d227a4aed470de9d15141e0e5fd3191e",
-   "inicio": "2026-12-09T00:10:00+00:00",
-   "local": "ATL",
-   "visita": "BOS",
-   "lados": [
-    {
-     "equipo": "BOS",
-     "local": false,
-     "modelo": 55.1,
-     "mercado": 63.1,
-     "momio": -200,
-     "casa": "típica (29 casas)",
-     "pinnacle": -183,
-     "ev": -11.4,
-     "prob": 59.1,
-     "estado": "nada",
-     "monto": 0,
-     "bajas": []
-    },
-    {
-     "equipo": "ATL",
-     "local": true,
-     "modelo": 44.9,
-     "mercado": 36.9,
-     "momio": 163,
-     "casa": "típica (29 casas)",
-     "pinnacle": 164,
-     "ev": 7.7,
-     "prob": 40.9,
-     "estado": "valor",
-     "monto": 12,
-     "bajas": [
-      {
-       "jugador": "Luguentz Dort",
-       "prob": 0,
-       "valor": 7.23
-      }
-     ]
-    }
-   ],
-   "puntos": [
-    {
-     "mercado": "spreads",
-     "lado": "V",
-     "texto": "BOS -5.5",
-     "modelo": 40.3,
-     "mercado_pct": 50.2,
-     "momio": -110,
-     "casa": "típica (10 casas)",
-     "ev": -16.3,
-     "estado": "sospechosa",
-     "monto": 0
-    },
-    {
-     "mercado": "spreads",
-     "lado": "L",
-     "texto": "ATL +5.5",
-     "modelo": 59.7,
-     "mercado_pct": 49.8,
-     "momio": -112,
-     "casa": "típica (10 casas)",
-     "ev": 6.0,
-     "estado": "sospechosa",
-     "monto": 0
-    },
-    {
-     "mercado": "totals",
-     "lado": "Over",
-     "texto": "Over 217.5",
-     "modelo": 56.3,
-     "mercado_pct": 48.2,
-     "momio": -114,
-     "casa": "típica (14 casas)",
-     "ev": 3.5,
-     "estado": "nada",
-     "monto": 0
-    },
-    {
-     "mercado": "totals",
-     "lado": "Under",
-     "texto": "Under 217.5",
-     "modelo": 43.7,
-     "mercado_pct": 51.8,
-     "momio": -107,
-     "casa": "típica (14 casas)",
-     "ev": -13.6,
-     "estado": "nada",
-     "monto": 0
-    }
-   ],
-   "justo": [
-    {
-     "mercado": "h2h",
-     "lado": "ATL",
-     "linea": null,
-     "prob": 0.3694,
-     "minimo": 177,
-     "justo": 171
-    },
-    {
-     "mercado": "h2h",
-     "lado": "BOS",
-     "linea": null,
-     "prob": 0.6306,
-     "minimo": -161,
-     "justo": -170
-    },
-    {
-     "mercado": "spreads",
-     "lado": "ATL",
-     "linea": 5.0,
-     "prob": 0.4977,
-     "minimo": 105,
-     "justo": 101
-    },
-    {
-     "mercado": "spreads",
-     "lado": "BOS",
-     "linea": -5.0,
-     "prob": 0.5023,
-     "minimo": 104,
-     "justo": -100
-    },
-    {
-     "mercado": "totals",
-     "lado": "Over",
-     "linea": 218.5,
-     "prob": 0.4817,
-     "minimo": 112,
-     "justo": 108
-    },
-    {
-     "mercado": "totals",
-     "lado": "Under",
-     "linea": 218.5,
-     "prob": 0.5183,
-     "minimo": -103,
-     "justo": -107
-    }
-   ],
-   "proyeccion": {
-    "margen_local": -1.7,
-    "total": 221.5,
-    "margen_apuesta": -3.3,
-    "total_apuesta": 220.0,
-    "pin_spread_local": 5.0,
-    "pin_total": 218.5,
-    "sigma_margen": 14.1,
-    "sigma_total": 19.1
-   }
-  },
-  {
    "id": "c3b57d1696c9a70238a581ec77f73205",
-   "inicio": "2026-12-09T02:40:00+00:00",
+   "inicio": "2026-12-09T02:45:00+00:00",
    "local": "MEM",
    "visita": "SAS",
    "lados": [
     {
      "equipo": "SAS",
      "local": false,
-     "modelo": 69.6,
-     "mercado": 74.4,
-     "momio": -360,
+     "modelo": 67.9,
+     "mercado": 77.0,
+     "momio": -400,
      "casa": "típica (29 casas)",
-     "pinnacle": -327,
-     "ev": -8.0,
-     "prob": 72.0,
+     "pinnacle": -384,
+     "ev": -9.5,
+     "prob": 72.4,
      "estado": "nada",
      "monto": 0,
-     "bajas": []
+     "bajas": [
+      {
+       "jugador": "Luke Kornet",
+       "prob": 0,
+       "valor": 5.73
+      }
+     ]
     },
     {
      "equipo": "MEM",
      "local": true,
-     "modelo": 30.4,
-     "mercado": 25.6,
-     "momio": 279,
+     "modelo": 32.1,
+     "mercado": 23.0,
+     "momio": 300,
      "casa": "típica (29 casas)",
-     "pinnacle": 279,
-     "ev": 6.2,
-     "prob": 28.0,
+     "pinnacle": 321,
+     "ev": 10.3,
+     "prob": 27.6,
      "estado": "valor",
-     "monto": 6,
+     "monto": 9,
      "bajas": [
       {
-       "jugador": "Cedric Coward",
-       "prob": 50,
-       "valor": 13.85
-      },
-      {
        "jugador": "Ty Jerome",
-       "prob": 50,
+       "prob": 0,
        "valor": 13.1
       }
      ]
@@ -215,48 +64,48 @@
     {
      "mercado": "spreads",
      "lado": "V",
-     "texto": "SAS -8.5",
-     "modelo": 43.5,
-     "mercado_pct": 50.2,
+     "texto": "SAS -9.5",
+     "modelo": 38.8,
+     "mercado_pct": 49.8,
      "momio": -110,
-     "casa": "típica (18 casas)",
-     "ev": -10.8,
-     "estado": "nada",
+     "casa": "típica (20 casas)",
+     "ev": -15.4,
+     "estado": "sospechosa",
      "monto": 0
     },
     {
      "mercado": "spreads",
      "lado": "L",
-     "texto": "MEM +8.5",
-     "modelo": 56.5,
-     "mercado_pct": 49.8,
+     "texto": "MEM +9.5",
+     "modelo": 61.2,
+     "mercado_pct": 50.2,
      "momio": -110,
-     "casa": "típica (18 casas)",
-     "ev": 1.7,
-     "estado": "nada",
+     "casa": "típica (20 casas)",
+     "ev": 6.3,
+     "estado": "sospechosa",
      "monto": 0
     },
     {
      "mercado": "totals",
      "lado": "Over",
-     "texto": "Over 219.5",
-     "modelo": 60.9,
-     "mercado_pct": 49.0,
+     "texto": "Over 217.5",
+     "modelo": 64.8,
+     "mercado_pct": 49.5,
      "momio": -110,
-     "casa": "típica (20 casas)",
-     "ev": 5.9,
+     "casa": "típica (17 casas)",
+     "ev": 9.9,
      "estado": "sospechosa",
      "monto": 0
     },
     {
      "mercado": "totals",
      "lado": "Under",
-     "texto": "Under 219.5",
-     "modelo": 39.1,
-     "mercado_pct": 51.0,
+     "texto": "Under 217.5",
+     "modelo": 35.2,
+     "mercado_pct": 50.5,
      "momio": -110,
-     "casa": "típica (20 casas)",
-     "ev": -15.0,
+     "casa": "típica (17 casas)",
+     "ev": -18.9,
      "estado": "sospechosa",
      "monto": 0
     }
@@ -266,58 +115,58 @@
      "mercado": "h2h",
      "lado": "MEM",
      "linea": null,
-     "prob": 0.2563,
-     "minimo": 299,
-     "justo": 291
+     "prob": 0.2304,
+     "minimo": 343,
+     "justo": 335
     },
     {
      "mercado": "h2h",
      "lado": "SAS",
      "linea": null,
-     "prob": 0.7437,
-     "minimo": -269,
-     "justo": -290
+     "prob": 0.7696,
+     "minimo": -307,
+     "justo": -334
     },
     {
      "mercado": "spreads",
      "lado": "MEM",
-     "linea": 8.5,
-     "prob": 0.4977,
-     "minimo": 105,
-     "justo": 101
-    },
-    {
-     "mercado": "spreads",
-     "lado": "SAS",
-     "linea": -8.5,
+     "linea": 9.5,
      "prob": 0.5023,
      "minimo": 104,
      "justo": -100
     },
     {
+     "mercado": "spreads",
+     "lado": "SAS",
+     "linea": -9.5,
+     "prob": 0.4977,
+     "minimo": 105,
+     "justo": 101
+    },
+    {
      "mercado": "totals",
      "lado": "Over",
-     "linea": 219.5,
-     "prob": 0.4898,
-     "minimo": 109,
-     "justo": 105
+     "linea": 217.5,
+     "prob": 0.4954,
+     "minimo": 106,
+     "justo": 102
     },
     {
      "mercado": "totals",
      "lado": "Under",
-     "linea": 219.5,
-     "prob": 0.5102,
-     "minimo": -100,
-     "justo": -104
+     "linea": 217.5,
+     "prob": 0.5046,
+     "minimo": 103,
+     "justo": -101
     }
    ],
    "proyeccion": {
-    "margen_local": -6.2,
+    "margen_local": -5.5,
     "total": 224.7,
-    "margen_apuesta": -7.3,
-    "total_apuesta": 222.1,
-    "pin_spread_local": 8.5,
-    "pin_total": 219.5,
+    "margen_apuesta": -7.5,
+    "total_apuesta": 221.1,
+    "pin_spread_local": 9.5,
+    "pin_total": 217.5,
     "sigma_margen": 14.1,
     "sigma_total": 19.1
    }
@@ -516,7 +365,7 @@
    "ev": 3.3,
    "resultado": "PENDIENTE",
    "ganancia": 0.0,
-   "clv": null
+   "clv": -11.7
   },
   {
    "registrada": "2026-12-07T18:06+00:00",
@@ -1684,8 +1533,8 @@
   "roi": 11.4,
   "bankroll": 1137.13,
   "bankroll_inicial": 1000,
-  "clv_promedio": -0.2,
-  "clv_positivo": 22,
+  "clv_promedio": -0.5,
+  "clv_positivo": 21,
   "clv_pts": 0.29,
   "parlays": {
    "registrados": 4,
@@ -3713,6 +3562,14 @@
    "spread_local": 4.0,
    "total": 229.0
   },
+  "d227a4aed470de9d15141e0e5fd3191e": {
+   "h2h": {
+    "ATL": 0.3694,
+    "BOS": 0.6306
+   },
+   "spread_local": 5.0,
+   "total": 218.5
+  },
   "d6ed1e97c331fc604506e4c354ab1cdc": {
    "h2h": {
     "CHI": 0.5434,
@@ -3891,9 +3748,9 @@
   }
  },
  "creditos": {
-  "restantes": 426,
-  "usados": 74,
-  "fecha": "2026-12-08T15:03+00:00"
+  "restantes": 420,
+  "usados": 80,
+  "fecha": "2026-12-09T02:11+00:00"
  },
  "comparacion": {
   "partidos": 117,
